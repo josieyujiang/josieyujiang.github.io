@@ -1,0 +1,7 @@
+# Workspace-only files
+/src/
+/codex-artifacts/
+/docs/
+/tests/
+/AGENTS.md
+/.project-meta
